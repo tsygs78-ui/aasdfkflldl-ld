@@ -55,3 +55,4 @@
 .number-result strong{display:block;font-size:48px;line-height:1.2;color:var(--cyan)}
 .number-history{display:grid;gap:8px;margin-top:12px}.number-history .item{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
 @media(max-width:520px){.number-grid{gap:7px}.number-chip{min-height:54px;font-size:20px;border-radius:11px}.demo-balance{padding:12px}}
+.dice-row{display:flex;gap:12px;justify-content:center;margin:16px 0}.die{display:grid;place-items:center;width:58px;height:58px;border-radius:14px;background:linear-gradient(145deg,#17283a,#07111c);border:1px solid var(--green);box-shadow:0 0 16px #00ff8833;font-size:28px;color:#fff}.number-chip[data-pick]{min-height:78px;font-size:22px}
